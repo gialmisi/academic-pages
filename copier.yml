@@ -55,8 +55,8 @@ color_scheme:
   type: str
   help: "Color scheme"
   choices:
-    slate: "Dark (slate)"
-    default: "Light (default)"
+    "Dark (slate)": slate
+    "Light (default)": default
   default: "slate"
 
 primary_color:
