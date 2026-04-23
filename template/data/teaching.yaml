@@ -1,0 +1,8 @@
+teachings:
+  - course: "Example Course 101"
+    position: "Lecturer"
+    institution: "University of Example"
+    period: "2023 - 2024"
+    details: >
+      Replace with course description.
+    include: [website, cv]

@@ -1,0 +1,24 @@
+projects:
+  - name: "Example Research Project"
+    organization: "Research Council of Example"
+    id: 123456
+    period: "2023 - ongoing"
+    details: >
+      Replace with a description of your research project.
+    include: [website, cv]
+
+positions:
+  - organization: "University of Example"
+    position: "Post-doctoral researcher"
+    period: "2024 - ongoing"
+    details: >
+      Replace with a description of your current position.
+    include: [website, cv]
+
+visits: []
+# Example:
+# - institution: "Host University"
+#   location: "City, Country"
+#   period: "2024"
+#   details: "Description of visit"
+#   include: [website, cv]

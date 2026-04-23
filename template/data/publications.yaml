@@ -1,0 +1,16 @@
+publications:
+  - title: "Example Paper Title: A Study of Something Important"
+    authors: "A. Author, B. Coauthor, C. Contributor"
+    journal: "Journal of Example Studies 42 (1), 1-20"
+    year: "2024"
+    doi: "https://doi.org/10.1234/example.2024.001"
+    open_access: "https://example.com/paper"
+    rcf_category: "A1"
+    include: [website, cv]
+  - title: "Another Example: Methods and Applications"
+    authors: "B. Coauthor, A. Author"
+    journal: "Proceedings of the Example Conference, 100-110"
+    year: "2023"
+    doi: "https://doi.org/10.1234/example.2023.002"
+    rcf_category: "A4"
+    include: [website, cv]

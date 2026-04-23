@@ -1,0 +1,8 @@
+supervisions: []
+# Example:
+# - type: "Master's thesis"
+#   student: "Student Name"
+#   title: "Thesis title"
+#   institution: "University"
+#   period: "2024"
+#   include: [cv]

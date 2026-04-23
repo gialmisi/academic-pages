@@ -1,0 +1,81 @@
+# {{ full_name }} — Academic Homepage
+
+Personal academic homepage built with [ProperDocs](https://github.com/ProperDocs/properdocs) and [MaterialX](https://github.com/jaywhj/mkdocs-materialx).
+
+Generated from the [academic-pages](https://github.com/TEMPLATE_OWNER/academic-pages) template.
+
+## Quick start
+
+### Prerequisites
+
+- [uv](https://docs.astral.sh/uv/) for Python dependency management
+- [just](https://github.com/casey/just) command runner (optional)
+- A LaTeX distribution with `pdflatex` for PDF generation (optional)
+
+### Install and preview
+
+```bash
+uv sync
+just serve
+# or: uv run properdocs serve
+```
+
+Visit `http://127.0.0.1:8000` to preview your site.
+
+### Deploy
+
+```bash
+just deploy
+# or: uv run properdocs gh-deploy --remote-branch main
+```
+
+Alternatively, push to the `work` branch and let GitHub Actions deploy automatically.
+
+## Updating content
+
+All content lives in YAML files under `data/`. Edit these files and rebuild.
+
+### Personal information
+
+Edit `data/personal.yaml` — your name, bio, photo, social links, and tagline.
+
+### The `include` field
+
+Each entry has an `include` list controlling where it appears:
+- `include: [website]` — website only
+- `include: [cv]` — CV only
+- `include: [website, cv]` — both
+
+### Data files
+
+| File | Contents |
+|---|---|
+| `personal.yaml` | Name, bio, social links, ORCID, languages |
+| `education.yaml` | Degrees |
+| `publications.yaml` | Publications (with `rcf_category` for publication list) |
+| `research.yaml` | Positions, visits, projects |
+| `teaching.yaml` | Teaching experience |
+| `activities.yaml` | Positions of trust, rewards, funding |
+| `disseminations.yaml` | Talks, conferences, posters |
+| `supervision.yaml` | Thesis supervision |
+| `manuscripts.yaml` | Manuscripts under review |
+| `career_breaks.yaml` | Career breaks (CV only) |
+| `other_education.yaml` | Additional education (CV only) |
+| `other_merits.yaml` | Other merits (CV only) |
+
+## Updating the template
+
+This project was generated with [Copier](https://copier.readthedocs.io/). To pull in template updates:
+
+```bash
+pip install copier
+copier update
+```
+
+## Building CV and publication list
+
+```bash
+just cv              # Build CV PDF
+just publications    # Build publication list PDF
+just docs            # Build both
+```

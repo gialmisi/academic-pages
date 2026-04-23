@@ -1,0 +1,73 @@
+_subdirectory: template
+_templates_suffix: .jinja
+
+_tasks:
+  - "ln -snf ../data website/data"
+
+full_name:
+  type: str
+  help: "Your full name (e.g., Jane Doe)"
+
+name_last_first:
+  type: str
+  help: "Name in Last, First format for CV (e.g., Doe, Jane)"
+
+title:
+  type: str
+  help: "Title after your name (e.g., PhD, MSc, Professor)"
+  default: "PhD"
+
+orcid:
+  type: str
+  help: "ORCID identifier (e.g., 0000-0002-1234-5678), leave empty if none"
+  default: ""
+
+institution:
+  type: str
+  help: "Your current institution"
+  default: "University of Example"
+
+department:
+  type: str
+  help: "Your department or research group"
+  default: ""
+
+github_username:
+  type: str
+  help: "Your GitHub username"
+
+repo_name:
+  type: str
+  help: "GitHub repository name"
+  default: "{{ github_username }}.github.io"
+
+google_scholar_url:
+  type: str
+  help: "Google Scholar profile URL (leave empty to skip)"
+  default: ""
+
+linkedin_username:
+  type: str
+  help: "LinkedIn username (leave empty to skip)"
+  default: ""
+
+color_scheme:
+  type: str
+  help: "Color scheme"
+  choices:
+    slate: "Dark (slate)"
+    default: "Light (default)"
+  default: "slate"
+
+primary_color:
+  type: str
+  help: "Primary accent color"
+  choices:
+    - black
+    - blue
+    - indigo
+    - teal
+    - green
+    - red
+    - purple
+  default: "black"

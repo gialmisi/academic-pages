@@ -1,0 +1,31 @@
+name: "{{ name_last_first }}"
+full_name: "{{ full_name }}"
+title: "{{ title }}"
+{% if orcid %}orcid: "{{ orcid }}"{% endif %}
+institution: "{{ institution }}"
+{% if department %}department: "{{ department }}"{% endif %}
+
+photo: "assets/photo.jpg"
+
+tagline: >
+  Replace this with a short tagline that summarizes your research
+  interests or professional focus.
+
+about: >
+  Replace this with your full about text. This will appear on the
+  homepage under the "About me" heading. You can write multiple
+  paragraphs using Markdown formatting.
+
+
+  This is a second paragraph demonstrating that you can have
+  multiple paragraphs in a YAML block scalar.
+
+languages:
+  - language: "English"
+    level: "native"
+
+social:
+{% if google_scholar_url %}  google_scholar: "{{ google_scholar_url }}"{% endif %}
+{% if linkedin_username %}  linkedin: "{{ linkedin_username }}"{% endif %}
+  github: "{{ github_username }}"
+{% if orcid %}  orcid: "{{ orcid }}"{% endif %}

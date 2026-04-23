@@ -1,0 +1,7 @@
+site/
+cv/output/
+publications/output/
+__pycache__/
+*.pyc
+.cache/
+uv.lock

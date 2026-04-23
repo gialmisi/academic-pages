@@ -1,0 +1,11 @@
+conferences:
+  - title: "Example Conference Presentation"
+    event: "International Conference on Examples, City, Country"
+    date: "2024"
+    include: [website]
+# Optional fields: slides, recording
+
+invitations: []
+presentations: []
+tutorials: []
+posters: []

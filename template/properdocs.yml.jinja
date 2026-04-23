@@ -1,0 +1,53 @@
+site_name: "{{ full_name }}"
+docs_dir: "website"
+site_dir: "site"
+
+nav:
+  - {{ full_name }}: "index.md"
+  - Research Experience: "research.md"
+  - Publications: "publications.md"
+  - Activities and Rewards: "activities.md"
+  - Education and Teaching: "education.md"
+  - Dissemination: "dissemination.md"
+
+watch:
+  - website
+
+theme:
+  name: materialx
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - palette.switch
+    - navigation.tabs
+    - navigation.tabs.sticky
+  nav_style: dark
+  locale: en
+  palette:
+    scheme: {{ color_scheme }}
+    primary: {{ primary_color }}
+  logo: assets/photo.jpg
+  favicon: assets/favicon.ico
+
+plugins:
+  - search
+  - include-markdown
+  - macros:
+      module_name: macros/main
+
+extra:
+  macros_dir: "macros"
+  data_dir: "data"
+
+markdown_extensions:
+  - toc:
+      permalink: true
+      toc_depth: 2
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg

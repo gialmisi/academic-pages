@@ -1,0 +1,23 @@
+positions:
+  - position: "Example Committee Member"
+    organization: "Professional Society"
+    period: "2024, ongoing"
+    details: >
+      Replace with your position details.
+    include: [website, cv]
+
+rewards: []
+# Example:
+# - name: "Best Paper Award"
+#   organization: "Conference Name"
+#   date: "2024"
+#   details: "Description"
+#   include: [website, cv]
+
+fundings: []
+# Example:
+# - name: "Research Grant"
+#   organization: "Funding Body"
+#   date: "2024"
+#   details: "Description"
+#   include: [website, cv]

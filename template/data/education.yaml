@@ -1,0 +1,15 @@
+educations:
+  - degree: "PhD, Computer Science"
+    details: >
+      Example thesis description. Replace with your own.
+    institution: "University of Example"
+    year: "2024"
+    url: "https://example.com/thesis"
+    include: [website, cv]
+  - degree: "MSc, Computer Science"
+    details: >
+      Example master's thesis description.
+    institution: "University of Example"
+    year: "2020"
+    url: "https://example.com/msc-thesis"
+    include: [website, cv]
