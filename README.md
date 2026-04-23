@@ -18,7 +18,7 @@ Built with [ProperDocs](https://github.com/ProperDocs/properdocs) + [MaterialX](
 
 ```bash
 pip install copier
-copier copy gh:TEMPLATE_OWNER/academic-pages my-site
+copier copy gh:gialmisi/academic-pages my-site
 cd my-site
 ```
 
